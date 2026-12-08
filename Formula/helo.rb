@@ -2,27 +2,27 @@
 class Helo < Formula
   desc "CLI for Helo API"
   homepage "https://github.com/helo-email/helo-cli"
-  version "1.1.0"
+  version "1.1.1"
 
   on_macos do
     on_arm do
-      url "https://github.com/helo-email/helo-cli/releases/download/v1.1.0/helo_darwin_arm64.tar.gz"
-      sha256 "ea87f5583ba89d7853dd925c08d1eb68f25200b84820930dd2fcd657cf4d9292"
+      url "https://github.com/helo-email/helo-cli/releases/download/v1.1.1/helo_darwin_arm64.tar.gz"
+      sha256 "57fcb369dd28424c38a93e71c1e02a9b7dadac31801419f98962d867b5da9790"
     end
     on_intel do
-      url "https://github.com/helo-email/helo-cli/releases/download/v1.1.0/helo_darwin_amd64.tar.gz"
-      sha256 "1bef8785f3650f4caa4d713964e69f2b26a102a234b9fb04806d78567704104e"
+      url "https://github.com/helo-email/helo-cli/releases/download/v1.1.1/helo_darwin_amd64.tar.gz"
+      sha256 "72176c1978d23ad6d46609fd864c0e9badf76e6e1874c4092d47fe5c3476420f"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/helo-email/helo-cli/releases/download/v1.1.0/helo_linux_arm64.tar.gz"
-      sha256 "e82ec72732e20bdd35e0f7a9c189be25ecfa8030cf3fb2b3d52389e4226f4533"
+      url "https://github.com/helo-email/helo-cli/releases/download/v1.1.1/helo_linux_arm64.tar.gz"
+      sha256 "220a33e5a237385e8dcca5dd0e8e87b42619af05ee7da71f74847ba9f5765a2f"
     end
     on_intel do
-      url "https://github.com/helo-email/helo-cli/releases/download/v1.1.0/helo_linux_amd64.tar.gz"
-      sha256 "3a940dce234b1fe0b412166ebf63d4f0b80e0026bec4bbc39b6fe691dcd77de4"
+      url "https://github.com/helo-email/helo-cli/releases/download/v1.1.1/helo_linux_amd64.tar.gz"
+      sha256 "27b942f1b3cfbe6a8c2b252c208f00cc17043f74401f44d23bafbe1dabb8e4c5"
     end
   end
 
